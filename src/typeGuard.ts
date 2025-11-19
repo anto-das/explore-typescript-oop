@@ -10,7 +10,7 @@ const add =(num1:number | string,num2: number | string) : number | string =>{
     }
 }
 
-// console.log(add(2,2))
+console.log(add(2,2))
 
 type User={
     name:string;
